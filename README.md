@@ -8,7 +8,6 @@ The iShares iBoxx $ Investment Grade Corporate Bond ETF (LQD) is used as a trans
 
 **Portfolio snapshot:** 29 July 2026  
 **Primary deliverable:** [Open the full market risk analysis notebook](Corporate_Bond_Portfolio_Market_Risk_Analytics.ipynb)
-![Executive Risk Dashboard](assets/executive_risk_dashboard.png)
 
 ## Risk framework
 
