@@ -1,0 +1,34 @@
+# Jupyter temporary files
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Superseded working notebook
+Corporate_Bond_Portfolio_Risk_Analytics_V2_Draft.ipynb
+
+# Redundant source file: duplicate of the projected-cash-flow dataset
+Data/raw/Detailed Holdings and Analytics 2026.07.30.csv
