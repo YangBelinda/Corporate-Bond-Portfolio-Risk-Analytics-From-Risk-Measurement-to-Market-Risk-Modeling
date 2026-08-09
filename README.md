@@ -6,6 +6,9 @@ This project develops an end-to-end, decision-oriented market risk analytics fra
 
 The iShares iBoxx $ Investment Grade Corporate Bond ETF (LQD) is used as a transparent portfolio case study. The objective is not to demonstrate isolated bond-pricing formulas, but to connect market data, portfolio exposures, risk measurement, stress testing, risk management, and executive reporting in one reproducible workflow.
 
+**Portfolio snapshot:** 29 July 2026  
+**Primary deliverable:** [Open the full market risk analysis notebook](Corporate_Bond_Portfolio_Market_Risk_Analytics.ipynb)
+
 ## Risk framework
 
 ```text
